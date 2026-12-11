@@ -1,0 +1,78 @@
+id: ciencia-datos
+name: Proyecto Ciencia de Datos
+kind: project
+code: DSC
+extends: base-project
+description: Plantilla para proyectos de ciencia de datos y machine learning.
+dirs:
+  - data/raw
+  - data/interim
+  - data/processed
+  - data/external
+  - notebooks
+  - src
+  - models
+  - experiments
+  - reports/figures
+  - tests
+  - docs
+files:
+  - path: README.md
+    optional: true
+    condition: create_readme
+    content: |
+      # {project_id} - {project_name}
+
+      ## Descripción
+      {description}
+
+      ## Estructura
+      - `data/`: datos raw/interim/processed/external.
+      - `notebooks/`: exploración y experimentación.
+      - `src/`: código fuente reusable.
+      - `models/`: modelos entrenados y artefactos.
+      - `experiments/`: registros de experimentos.
+      - `reports/`: reportes y figuras.
+      - `tests/`: pruebas.
+      - `docs/`: documentación.
+
+      ## Reproducibilidad
+      - Documentar dependencias, semillas, parámetros y métricas.
+      - No modificar `data/raw/`.
+
+      ## Metadatos
+      - **ID**: {project_id}
+      - **Tipo**: {project_type}
+      - **Estado**: {status}
+      - **Creado**: {created_at}
+      - **Cliente**: {client}
+  - path: .gitignore
+    optional: true
+    condition: create_gitignore
+    content: |
+      # Python
+      __pycache__/
+      *.py[cod]
+      .venv/
+      venv/
+      .env
+      .ipynb_checkpoints/
+
+      # Data / models
+      data/raw/
+      data/interim/
+      data/processed/
+      models/
+      *.pkl
+      *.joblib
+      *.h5
+
+      # OS / editor
+      .DS_Store
+      .idea/
+      .vscode/
+      *.swp
+  - path: data/raw/README.md
+    content: |
+      # Raw data
+      Datos originales inmutables. No modificar.

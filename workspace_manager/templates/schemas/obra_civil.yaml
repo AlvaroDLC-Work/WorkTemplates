@@ -1,0 +1,57 @@
+id: obra-civil
+name: Proyecto Obra Civil
+kind: project
+code: CIV
+extends: base-project
+description: Plantilla para proyectos de obras civiles.
+dirs:
+  - 03_Trabajo/01_Inspecciones
+  - 03_Trabajo/02_Mediciones
+  - 03_Trabajo/03_Calculos
+  - 03_Trabajo/04_Fotografias
+  - 03_Trabajo/05_Planillas
+  - 03_Trabajo/06_Planos
+  - 03_Trabajo/07_Borradores
+  - 04_Entregables/Informes
+  - 04_Entregables/Planos
+  - 04_Entregables/Fotografias
+  - 04_Entregables/Planillas
+  - 04_Entregables/Actas
+files:
+  - path: README.md
+    optional: true
+    condition: create_readme
+    content: |
+      # {project_id} - {project_name}
+
+      ## Alcance
+      {description}
+
+      ## Ubicación
+      - 
+
+      ## Contratista
+      - 
+
+      ## Supervisor
+      - 
+
+      ## Actividades
+      - 
+
+      ## Observaciones
+      - 
+
+      ## Entregables
+      - Informes
+      - Planos
+      - Fotografías
+      - Planillas
+      - Actas
+
+      ## Metadatos
+      - **ID**: {project_id}
+      - **Tipo**: {project_type}
+      - **Estado**: {status}
+      - **Creado**: {created_at}
+      - **Cliente**: {client}

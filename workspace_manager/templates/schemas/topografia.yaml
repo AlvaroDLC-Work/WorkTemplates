@@ -1,0 +1,72 @@
+id: topografia
+name: Proyecto Topografía
+kind: project
+code: TOP
+extends: base-project
+description: Plantilla para proyectos de topografía.
+dirs:
+  - 02_Datos/01_Raw
+  - 02_Datos/02_Interim
+  - 02_Datos/03_Processed
+  - 02_Datos/04_External
+  - 03_Trabajo/01_Datos_Campo
+  - 03_Trabajo/02_Procesamiento
+  - 03_Trabajo/03_Calculos
+  - 03_Trabajo/04_Modelos
+  - 03_Trabajo/05_Superficies
+  - 03_Trabajo/06_Curvas_Nivel
+  - 03_Trabajo/07_Replanteo
+  - 04_Entregables/Coordenadas
+  - 04_Entregables/Planos
+  - 04_Entregables/Superficies
+  - 04_Entregables/Informes
+  - 04_Entregables/Exportaciones
+files:
+  - path: README.md
+    optional: true
+    condition: create_readme
+    content: |
+      # {project_id} - {project_name}
+
+      ## Descripción
+      {description}
+
+      ## Información topográfica
+      - **Ubicación**: 
+      - **Sistema de referencia**: 
+      - **Datum/Proyección**: 
+      - **Equipos**: GNSS / Estación total / Nivel
+
+      ## Flujo de datos
+      - `02_Datos/01_Raw/`: datos originales. **No modificar.**
+      - `02_Datos/02_Interim/`: datos intermedios de procesamiento.
+      - `02_Datos/03_Processed/`: datos procesados finales.
+      - `02_Datos/04_External/`: datos externos de referencia.
+
+      ## Procesamiento
+      - Control y validación de datos GNSS.
+      - Ajuste de estación total.
+      - Nivelación y control de cotas.
+      - Transformación de coordenadas y sistemas de referencia.
+      - Generación de superficies, modelos y curvas de nivel.
+
+      ## Entregables
+      - Coordenadas
+      - Planos
+      - Superficies
+      - Informes
+      - Exportaciones
+
+      ## Metadatos
+      - **ID**: {project_id}
+      - **Tipo**: {project_type}
+      - **Estado**: {status}
+      - **Creado**: {created_at}
+      - **Cliente**: {client}
+  - path: 02_Datos/01_Raw/README.md
+    content: |
+      # Datos Raw
+
+      Esta carpeta contiene datos originales de campo.
+      **No modificar ni sobrescribir los archivos originales.**
+      Registrar procedencia, fecha, equipo y operador.

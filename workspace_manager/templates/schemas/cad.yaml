@@ -1,0 +1,35 @@
+id: cad
+name: Proyecto CAD
+kind: project
+code: CAD
+extends: base-project
+description: Plantilla para proyectos de dibujo técnico CAD.
+dirs:
+  - 03_Trabajo/01_DWG
+  - 03_Trabajo/02_XREF
+  - 03_Trabajo/03_PDF
+  - 03_Trabajo/04_Bloques
+  - 03_Trabajo/05_Layouts
+  - 03_Trabajo/06_Impresion
+  - 03_Trabajo/07_Exportaciones
+files:
+  - path: README.md
+    optional: true
+    condition: create_readme
+    content: |
+      # {project_id} - {project_name}
+
+      ## Descripción
+      {description}
+
+      ## Convenciones CAD
+      - Mantener XREF separados en `03_Trabajo/02_XREF/`.
+      - Bloques reutilizables en `03_Trabajo/04_Bloques/`.
+      - Exportaciones finales en `03_Trabajo/07_Exportaciones/`.
+
+      ## Metadatos
+      - **ID**: {project_id}
+      - **Tipo**: {project_type}
+      - **Estado**: {status}
+      - **Creado**: {created_at}
+      - **Cliente**: {client}

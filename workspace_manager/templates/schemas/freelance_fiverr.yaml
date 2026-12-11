@@ -1,0 +1,229 @@
+id: freelance-fiverr
+name: Freelance Fiverr
+kind: freelance
+code: FRL
+description: Plantilla para servicios y órdenes en Fiverr.
+dirs:
+  - 00_Admin
+  - 01_Gig_Description
+  - 02_Gig_Images
+  - 03_Packages
+  - 04_FAQ
+  - 05_Client_Requirements
+  - 06_Orders
+  - 07_Deliverables
+  - 08_Portfolio
+files:
+  - path: README.md
+    optional: true
+    condition: create_readme
+    content: |
+      # {project_id} - {project_name}
+
+      ## Plataforma
+      Fiverr
+
+      ## Resumen
+      - **Estado**: {status}
+      - **Creado**: {created_at}
+      - **Descripción**: {description}
+
+      ## Estructura
+      - `01_Gig_Description/`: título y descripción del gig.
+      - `02_Gig_Images/`: imágenes/promocionales.
+      - `03_Packages/`: paquetes Basic/Standard/Premium.
+      - `04_FAQ/`: preguntas frecuentes.
+      - `05_Client_Requirements/`: requisitos del cliente.
+      - `06_Orders/`: seguimiento de órdenes.
+      - `07_Deliverables/`: entregables.
+      - `08_Portfolio/`: portafolio.
+  - path: PROJECT.yaml
+    optional: true
+    condition: create_project_metadata
+    content: |
+      project_id: "{project_id}"
+      project_name: "{project_name}"
+      project_type: "{project_type}"
+      platform: "Fiverr"
+      created_at: "{created_at}"
+      status: "{status}"
+      description: "{description}"
+      client: "{client}"
+      tags: []
+  - path: CHANGELOG.md
+    optional: true
+    content: |
+      # Changelog
+      ## [Unreleased]
+      - Proyecto creado ({created_at}).
+  - path: TODO.md
+    optional: true
+    content: |
+      # TODO
+      - [ ] Definir gig
+      - [ ] Configurar paquetes
+      - [ ] Preparar FAQ y requisitos
+  - path: .gitignore
+    optional: true
+    condition: create_gitignore
+    content: |
+      .DS_Store
+      .env
+      *.secret
+      *.local
+      __pycache__/
+      .vscode/
+      .idea/
+  - path: 01_Gig_Description/gig_title.md
+    content: |
+      # Gig Title
+
+      [Escribe un título claro y específico del servicio]
+
+      ## Notas
+      - Enfocar en el resultado o servicio.
+      - Evitar promesas irreales.
+  - path: 01_Gig_Description/gig_description.md
+    content: |
+      # Gig Description
+
+      ## Qué ofrezco
+      {description}
+
+      ## Para quién es este servicio
+      - 
+
+      ## Qué incluye
+      - 
+
+      ## Cómo trabajo
+      1. Revisión de requisitos
+      2. Ejecución
+      3. Revisión y entrega
+
+      ## Qué necesito de ti
+      - 
+
+      ## Nota
+      Describe el alcance con claridad. No incluir promesas de resultados no verificables.
+  - path: 03_Packages/packages.md
+    content: |
+      # Packages
+
+      ## Basic
+      - **Alcance**: 
+      - **Entregables**: 
+      - **Plazo**: 
+      - **Revisiones**: 
+      - **Precio**: [editar]
+
+      ## Standard
+      - **Alcance**: 
+      - **Entregables**: 
+      - **Plazo**: 
+      - **Revisiones**: 
+      - **Precio**: [editar]
+
+      ## Premium
+      - **Alcance**: 
+      - **Entregables**: 
+      - **Plazo**: 
+      - **Revisiones**: 
+      - **Precio**: [editar]
+  - path: 04_FAQ/faq.md
+    content: |
+      # FAQ
+
+      ## ¿Qué necesitas para empezar?
+      - 
+
+      ## ¿Qué incluye el servicio?
+      - 
+
+      ## ¿Cuántas revisiones incluye?
+      - 
+
+      ## ¿Qué no está incluido?
+      - 
+  - path: 05_Client_Requirements/requirements.md
+    content: |
+      # Requisitos del cliente
+
+      - Objetivo del proyecto:
+      - Archivos/datos necesarios:
+      - Formato de entrega:
+      - Plazo esperado:
+      - Información adicional:
+  - path: 06_Orders/order_checklist.md
+    content: |
+      # Order Checklist
+
+      - [ ] Requisitos recibidos
+      - [ ] Alcance confirmado
+      - [ ] Trabajo en progreso
+      - [ ] Control de calidad
+      - [ ] Entrega realizada
+      - [ ] Feedback recibido
+  - path: 07_Deliverables/delivery_message.md
+    content: |
+      # Delivery Message
+
+      Hola [Nombre del cliente],
+
+      Te comparto la entrega de [proyecto/orden]. Incluye:
+      - 
+
+      Por favor revisa los entregables y dime si necesitas ajustes dentro del alcance acordado.
+
+      Saludos,
+      [Tu nombre]
+  - path: 07_Deliverables/revision_policy.md
+    content: |
+      # Política de revisiones
+
+      - Revisiones incluidas: [según paquete]
+      - Revisiones cubren: ajustes dentro del alcance acordado.
+      - No cubren: cambios de alcance, nuevos entregables o requisitos adicionales.
+      - Plazo para solicitar revisión: [definir]
+  - path: 08_Portfolio/portfolio_project.md
+    content: |
+      # Portfolio Project
+
+      ## Project title
+      {project_name}
+
+      ## Overview
+      {description}
+
+      ## Client problem
+      - 
+
+      ## My role
+      - 
+
+      ## Scope
+      - 
+
+      ## Approach
+      - 
+
+      ## Tools and technologies
+      - 
+
+      ## Process
+      - 
+
+      ## Deliverables
+      - 
+
+      ## Results
+      - 
+
+      ## Lessons learned
+      - 
+
+      ## Screenshots and media
+      - 
+
+      ## Skills demonstrated
+      - 

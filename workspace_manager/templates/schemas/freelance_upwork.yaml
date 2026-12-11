@@ -1,0 +1,236 @@
+id: freelance-upwork
+name: Freelance Upwork
+kind: freelance
+code: FRL
+description: Plantilla para trabajos freelance en Upwork.
+dirs:
+  - 00_Admin
+  - 01_Job_Post
+  - 02_Proposal
+  - 03_Client_Communication
+  - 04_Working_Files
+  - 05_Deliverables
+  - 06_Portfolio
+  - 07_Contract
+  - 08_Invoice
+files:
+  - path: README.md
+    optional: true
+    condition: create_readme
+    content: |
+      # {project_id} - {project_name}
+
+      ## Plataforma
+      Upwork
+
+      ## Resumen
+      - **Cliente**: {client}
+      - **Estado**: {status}
+      - **Creado**: {created_at}
+      - **Descripción**: {description}
+
+      ## Estructura
+      - `00_Admin/`: información administrativa.
+      - `01_Job_Post/`: descripción del trabajo.
+      - `02_Proposal/`: propuesta y alcance.
+      - `03_Client_Communication/`: comunicación con cliente.
+      - `04_Working_Files/`: archivos de trabajo.
+      - `05_Deliverables/`: entregables.
+      - `06_Portfolio/`: material de portafolio.
+      - `07_Contract/`: contrato y términos.
+      - `08_Invoice/`: facturación.
+  - path: PROJECT.yaml
+    optional: true
+    condition: create_project_metadata
+    content: |
+      project_id: "{project_id}"
+      project_name: "{project_name}"
+      project_type: "{project_type}"
+      platform: "Upwork"
+      created_at: "{created_at}"
+      status: "{status}"
+      description: "{description}"
+      client: "{client}"
+      tags: []
+  - path: CHANGELOG.md
+    optional: true
+    content: |
+      # Changelog
+      ## [Unreleased]
+      - Proyecto creado ({created_at}).
+  - path: TODO.md
+    optional: true
+    content: |
+      # TODO
+      - [ ] Revisar job post
+      - [ ] Redactar propuesta
+      - [ ] Confirmar alcance y cronograma
+      - [ ] Preparar entregables
+  - path: .gitignore
+    optional: true
+    condition: create_gitignore
+    content: |
+      .DS_Store
+      Thumbs.db
+      .env
+      *.secret
+      *.local
+      __pycache__/
+      .vscode/
+      .idea/
+  - path: 02_Proposal/proposal_template.md
+    content: |
+      # Propuesta - {project_name}
+
+      ## 1. Personalización para el cliente
+      Hola [Nombre del cliente],
+
+      He revisado tu publicación sobre [proyecto/necesidad] y entiendo que buscas [objetivo principal].
+
+      ## 2. Comprensión del problema
+      - Contexto actual:
+      - Problema principal:
+      - Resultado esperado:
+
+      ## 3. Solución propuesta
+      - Enfoque:
+      - Actividades clave:
+      - Entregables:
+
+      ## 4. Experiencia relevante
+      - Proyecto similar 1:
+      - Proyecto similar 2:
+      - Resultado/logro relevante:
+
+      ## 5. Herramientas y metodología
+      - Herramientas:
+      - Metodología:
+      - Control de calidad:
+
+      ## 6. Cronograma
+      | Fase | Actividad | Duración estimada |
+      |------|-----------|-------------------|
+      | 1 | | |
+      | 2 | | |
+
+      ## 7. Hitos
+      - Hito 1:
+      - Hito 2:
+
+      ## 8. Precio o tarifa
+      - Modalidad: [fijo / por hora]
+      - Monto/tarifa: [completar]
+      - Condiciones:
+
+      ## 9. Preguntas pendientes
+      - 
+      - 
+
+      ## 10. Próximos pasos
+      Si te parece adecuado, puedo comenzar con [primer paso] y enviarte un primer avance en [plazo].
+  - path: 01_Job_Post/client_requirements.md
+    content: |
+      # Requisitos del cliente
+
+      ## Fuente
+      - Plataforma: Upwork
+      - Enlace/ID del job:
+      - Fecha:
+
+      ## Requisitos
+      - 
+
+      ## Restricciones
+      - 
+
+      ## Criterios de éxito
+      - 
+  - path: 02_Proposal/project_scope.md
+    content: |
+      # Alcance del proyecto
+
+      ## Objetivo
+      {description}
+
+      ## Incluido
+      - 
+
+      ## No incluido
+      - 
+
+      ## Supuestos
+      - 
+
+      ## Dependencias
+      - 
+  - path: 02_Proposal/milestones.md
+    content: |
+      # Hitos
+
+      | Hito | Entregable | Fecha objetivo | Estado |
+      |------|------------|----------------|--------|
+      | 1 | | | Pendiente |
+  - path: 05_Deliverables/delivery_checklist.md
+    content: |
+      # Checklist de entrega
+
+      - [ ] Entregables completos
+      - [ ] Revisión de calidad
+      - [ ] Formato correcto
+      - [ ] Archivos nombrados claramente
+      - [ ] Documentación incluida
+      - [ ] Confirmación de requisitos del cliente
+  - path: 03_Client_Communication/client_feedback.md
+    content: |
+      # Feedback del cliente
+
+      ## Fecha
+      - 
+
+      ## Comentarios
+      - 
+
+      ## Acciones
+      - [ ] 
+  - path: 06_Portfolio/portfolio_case_study.md
+    content: |
+      # Case Study
+
+      ## Project title
+      {project_name}
+
+      ## Overview
+      {description}
+
+      ## Client problem
+      - 
+
+      ## My role
+      - 
+
+      ## Scope
+      - 
+
+      ## Approach
+      - 
+
+      ## Tools and technologies
+      - 
+
+      ## Process
+      - 
+
+      ## Deliverables
+      - 
+
+      ## Results
+      - 
+
+      ## Lessons learned
+      - 
+
+      ## Screenshots and media
+      - 
+
+      ## Skills demonstrated
+      - 

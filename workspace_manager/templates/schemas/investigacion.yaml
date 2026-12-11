@@ -1,0 +1,37 @@
+id: investigacion
+name: Proyecto Investigación / Laboratorio
+kind: project
+code: LAB
+extends: base-project
+description: Plantilla para investigación y laboratorio.
+dirs:
+  - 01_Preguntas
+  - 02_Bibliografia
+  - 03_Experimentos
+  - 04_Datos
+  - 05_Resultados
+  - 06_Publicaciones
+files:
+  - path: README.md
+    optional: true
+    condition: create_readme
+    content: |
+      # {project_id} - {project_name}
+
+      ## Pregunta de investigación
+      {description}
+
+      ## Estructura
+      - `01_Preguntas/`: preguntas e hipótesis.
+      - `02_Bibliografia/`: fuentes y referencias.
+      - `03_Experimentos/`: diseño y ejecución.
+      - `04_Datos/`: datos obtenidos.
+      - `05_Resultados/`: análisis y resultados.
+      - `06_Publicaciones/`: borradores y publicaciones.
+
+      ## Metadatos
+      - **ID**: {project_id}
+      - **Tipo**: {project_type}
+      - **Estado**: {status}
+      - **Creado**: {created_at}
+      - **Cliente**: {client}

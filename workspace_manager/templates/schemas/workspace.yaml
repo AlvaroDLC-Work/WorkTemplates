@@ -1,0 +1,100 @@
+id: workspace
+name: Workspace Base
+kind: workspace
+description: Estructura principal del Workspace.
+dirs:
+  - 00_Inbox
+  - 01_Proyectos/CIV_Obras_Civiles
+  - 01_Proyectos/TOP_Topografia
+  - 01_Proyectos/CAD_Dibujo_Tecnico
+  - 01_Proyectos/DAT_Analisis_Datos
+  - 01_Proyectos/DSC_Ciencia_Datos
+  - 01_Proyectos/DEV_Desarrollo
+  - 01_Proyectos/AUT_Automatizacion
+  - 01_Proyectos/LAB_Investigacion
+  - 01_Proyectos/FRL_Freelance
+  - 02_Areas/01_Formacion
+  - 02_Areas/02_Herramientas/Scripts
+  - 02_Areas/02_Herramientas/Linux
+  - 02_Areas/02_Herramientas/OpenCode
+  - 02_Areas/02_Herramientas/Git
+  - 02_Areas/03_Bibliotecas/Python
+  - 02_Areas/03_Bibliotecas/CAD
+  - 02_Areas/03_Bibliotecas/Web
+  - 02_Areas/04_Gestion_Personal
+  - 03_Recursos/CAD
+  - 03_Recursos/Python
+  - 03_Recursos/GIS
+  - 03_Recursos/Documentacion
+  - 03_Recursos/Normas
+  - 03_Recursos/Manuales
+  - 03_Recursos/Imagenes
+  - 03_Recursos/Datos_Publicos
+  - 04_Plantillas/Base_Proyecto
+  - 04_Plantillas/Proyecto_Obra_Civil
+  - 04_Plantillas/Proyecto_Topografia
+  - 04_Plantillas/Proyecto_CAD
+  - 04_Plantillas/Proyecto_Analisis_Datos
+  - 04_Plantillas/Proyecto_Ciencia_Datos
+  - 04_Plantillas/Proyecto_Desarrollo
+  - 04_Plantillas/Proyecto_Automatizacion
+  - 04_Plantillas/Proyecto_Freelance/Upwork
+  - 04_Plantillas/Proyecto_Freelance/Fiverr
+  - 04_Plantillas/Proyecto_Freelance/Freelancer
+  - 04_Plantillas/Proyecto_Freelance/Workana
+  - 04_Plantillas/Proyecto_Freelance/General
+  - 05_Archivo
+  - 06_Administracion/Planificacion
+  - 06_Administracion/Finanzas
+  - 06_Administracion/Clientes
+  - 06_Administracion/Contratos
+  - 06_Administracion/Seguimiento
+  - 06_Administracion/Inventario_Proyectos
+  - 99_Temporal
+files:
+  - path: 00_Inbox/.gitkeep
+    content: ""
+  - path: 99_Temporal/.gitkeep
+    content: ""
+  - path: 04_Plantillas/Proyecto_Freelance/portfolio_case_study.md
+    content: |
+      # Case Study
+
+      ## Project title
+      
+
+      ## Overview
+      
+
+      ## Client problem
+      - 
+
+      ## My role
+      - 
+
+      ## Scope
+      - 
+
+      ## Approach
+      - 
+
+      ## Tools and technologies
+      - 
+
+      ## Process
+      - 
+
+      ## Deliverables
+      - 
+
+      ## Results
+      - 
+
+      ## Lessons learned
+      - 
+
+      ## Screenshots and media
+      - 
+
+      ## Skills demonstrated
+      - 

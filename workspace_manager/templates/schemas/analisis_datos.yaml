@@ -1,0 +1,54 @@
+id: analisis-datos
+name: Proyecto Análisis de Datos
+kind: project
+code: DAT
+extends: base-project
+description: Plantilla para proyectos de análisis de datos.
+dirs:
+  - 02_Datos/raw
+  - 02_Datos/interim
+  - 02_Datos/processed
+  - 02_Datos/external
+  - 03_Trabajo/notebooks
+  - 03_Trabajo/scripts
+  - 03_Trabajo/reports
+  - 03_Trabajo/visualizations
+  - 04_Entregables/datasets
+  - 04_Entregables/charts
+  - 04_Entregables/dashboards
+  - 04_Entregables/reports
+files:
+  - path: README.md
+    optional: true
+    condition: create_readme
+    content: |
+      # {project_id} - {project_name}
+
+      ## Descripción
+      {description}
+
+      ## Datos
+      - `02_Datos/raw/`: datos originales, no modificar.
+      - `02_Datos/interim/`: datos intermedios.
+      - `02_Datos/processed/`: datos procesados.
+      - `02_Datos/external/`: fuentes externas.
+
+      ## Trabajo
+      - Notebooks: `03_Trabajo/notebooks/`
+      - Scripts: `03_Trabajo/scripts/`
+      - Reportes: `03_Trabajo/reports/`
+      - Visualizaciones: `03_Trabajo/visualizations/`
+
+      ## Entregables
+      - Datasets, gráficos, dashboards y reportes en `04_Entregables/`.
+
+      ## Metadatos
+      - **ID**: {project_id}
+      - **Tipo**: {project_type}
+      - **Estado**: {status}
+      - **Creado**: {created_at}
+      - **Cliente**: {client}
+  - path: 02_Datos/raw/README.md
+    content: |
+      # Raw data
+      Datos originales. No modificar.

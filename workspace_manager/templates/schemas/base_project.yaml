@@ -1,0 +1,97 @@
+id: base-project
+name: Base Proyecto
+kind: base
+description: Plantilla base para todos los proyectos.
+dirs:
+  - 00_Admin
+  - 01_Documentacion
+  - 02_Datos
+  - 03_Trabajo
+  - 04_Entregables
+  - 05_Referencias
+  - 06_Registro
+  - 07_Recursos
+files:
+  - path: README.md
+    optional: true
+    condition: create_readme
+    content: |
+      # {project_id} - {project_name}
+
+      ## Descripción
+      {description}
+
+      ## Metadatos
+      - **ID**: {project_id}
+      - **Tipo**: {project_type}
+      - **Estado**: {status}
+      - **Creado**: {created_at}
+      - **Cliente**: {client}
+
+      ## Estructura
+      - `00_Admin/`: administración del proyecto.
+      - `01_Documentacion/`: documentación y especificaciones.
+      - `02_Datos/`: datos del proyecto.
+      - `03_Trabajo/`: archivos de trabajo.
+      - `04_Entregables/`: entregables finales.
+      - `05_Referencias/`: referencias y fuentes.
+      - `06_Registro/`: bitácora y seguimiento.
+      - `07_Recursos/`: recursos de apoyo.
+
+      ## Notas
+      - 
+  - path: CHANGELOG.md
+    optional: true
+    content: |
+      # Changelog
+
+      ## [Unreleased]
+      - Proyecto creado ({created_at}).
+  - path: PROJECT.yaml
+    optional: true
+    condition: create_project_metadata
+    content: |
+      project_id: "{project_id}"
+      project_name: "{project_name}"
+      project_type: "{project_type}"
+      created_at: "{created_at}"
+      status: "{status}"
+      description: "{description}"
+      client: "{client}"
+      tags: []
+  - path: .gitignore
+    optional: true
+    condition: create_gitignore
+    content: |
+      # OS / editor
+      .DS_Store
+      Thumbs.db
+      .idea/
+      .vscode/
+      *.swp
+      *.swo
+      *~
+
+      # Logs y temporales
+      *.log
+      tmp/
+      .cache/
+
+      # Entornos
+      .env
+      .venv/
+      venv/
+      __pycache__/
+      *.pyc
+
+      # Datos sensibles/locales
+      *.local
+      *.secret
+  - path: TODO.md
+    optional: true
+    content: |
+      # TODO - {project_name}
+
+      - [ ] Definir alcance
+      - [ ] Reunir información inicial
+      - [ ] Preparar entregables

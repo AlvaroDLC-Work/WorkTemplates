@@ -1,0 +1,38 @@
+id: desarrollo-web
+name: Proyecto Desarrollo Web
+kind: project
+code: DEV
+extends: base-project
+description: Plantilla para proyectos de desarrollo web.
+dirs:
+  - 03_Trabajo/src
+  - 03_Trabajo/tests
+  - 03_Trabajo/docs
+  - 03_Trabajo/scripts
+  - 03_Trabajo/assets
+  - 03_Trabajo/config
+  - 03_Trabajo/examples
+files:
+  - path: README.md
+    optional: true
+    condition: create_readme
+    content: |
+      # {project_id} - {project_name}
+
+      ## Descripción
+      {description}
+
+      ## Desarrollo
+      - Código fuente: `03_Trabajo/src/`
+      - Pruebas: `03_Trabajo/tests/`
+      - Documentación: `03_Trabajo/docs/`
+      - Scripts: `03_Trabajo/scripts/`
+      - Assets: `03_Trabajo/assets/`
+      - Configuración: `03_Trabajo/config/`
+
+      ## Metadatos
+      - **ID**: {project_id}
+      - **Tipo**: {project_type}
+      - **Estado**: {status}
+      - **Creado**: {created_at}
+      - **Cliente**: {client}

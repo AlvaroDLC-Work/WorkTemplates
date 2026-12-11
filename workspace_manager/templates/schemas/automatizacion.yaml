@@ -1,0 +1,69 @@
+id: automatizacion
+name: Proyecto Python / Automatización
+kind: project
+code: AUT
+extends: base-project
+description: Plantilla para proyectos Python y automatización.
+dirs:
+  - src
+  - tests
+  - scripts
+  - docs
+  - examples
+  - config
+files:
+  - path: README.md
+    optional: true
+    condition: create_readme
+    content: |
+      # {project_id} - {project_name}
+
+      ## Descripción
+      {description}
+
+      ## Estructura
+      - `src/`: código fuente.
+      - `tests/`: pruebas.
+      - `scripts/`: scripts ejecutables.
+      - `docs/`: documentación.
+      - `examples/`: ejemplos.
+      - `config/`: configuración.
+
+      ## Metadatos
+      - **ID**: {project_id}
+      - **Tipo**: {project_type}
+      - **Estado**: {status}
+      - **Creado**: {created_at}
+      - **Cliente**: {client}
+  - path: pyproject.toml
+    content: |
+      [build-system]
+      requires = ["setuptools>=68", "wheel"]
+      build-backend = "setuptools.build_meta"
+
+      [project]
+      name = "{project_slug}"
+      version = "0.1.0"
+      description = "{description}"
+      requires-python = ">=3.11"
+      dependencies = []
+
+      [tool.pytest.ini_options]
+      testpaths = ["tests"]
+  - path: .gitignore
+    optional: true
+    condition: create_gitignore
+    content: |
+      __pycache__/
+      *.py[cod]
+      *.egg-info/
+      .venv/
+      venv/
+      .env
+      .pytest_cache/
+      dist/
+      build/
+      .DS_Store
+      .idea/
+      .vscode/
+      *.swp

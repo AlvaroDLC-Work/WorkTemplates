@@ -1,0 +1,176 @@
+id: freelance-general
+name: Freelance General
+kind: freelance
+code: FRL
+description: Plantilla adaptable para trabajos freelance en otras plataformas.
+dirs:
+  - 00_Admin
+  - 01_Perfil_Servicio
+  - 02_Propuesta
+  - 03_Alcance
+  - 04_Presupuesto_Cronograma
+  - 05_Contrato
+  - 06_Comunicacion
+  - 07_Entregables
+  - 08_Portafolio
+  - 09_Evaluacion
+files:
+  - path: README.md
+    optional: true
+    condition: create_readme
+    content: |
+      # {project_id} - {project_name}
+
+      ## Plataforma
+      General / Otra
+
+      - **Cliente**: {client}
+      - **Estado**: {status}
+      - **Creado**: {created_at}
+      - **Descripción**: {description}
+  - path: PROJECT.yaml
+    optional: true
+    condition: create_project_metadata
+    content: |
+      project_id: "{project_id}"
+      project_name: "{project_name}"
+      project_type: "{project_type}"
+      platform: "General"
+      created_at: "{created_at}"
+      status: "{status}"
+      description: "{description}"
+      client: "{client}"
+      tags: []
+  - path: CHANGELOG.md
+    optional: true
+    content: |
+      # Changelog
+      ## [Unreleased]
+      - Proyecto creado ({created_at}).
+  - path: .gitignore
+    optional: true
+    condition: create_gitignore
+    content: |
+      .DS_Store
+      .env
+      *.secret
+      *.local
+      .vscode/
+      .idea/
+  - path: 01_Perfil_Servicio/service_profile.md
+    content: |
+      # Perfil profesional y descripción del servicio
+
+      ## Perfil profesional
+      - Especialidad:
+      - Experiencia:
+
+      ## Servicio
+      {description}
+  - path: 02_Propuesta/proposal.md
+    content: |
+      # Propuesta
+
+      ## Comprensión
+      - 
+
+      ## Solución
+      - 
+
+      ## Metodología y herramientas
+      - 
+
+      ## Próximos pasos
+      - 
+  - path: 03_Alcance/scope.md
+    content: |
+      # Alcance
+
+      ## Incluido
+      - 
+
+      ## No incluido
+      - 
+  - path: 04_Presupuesto_Cronograma/budget_schedule.md
+    content: |
+      # Presupuesto y cronograma
+
+      ## Presupuesto
+      - Modalidad: [fijo/hora]
+      - Valor: [editar]
+
+      ## Cronograma
+      | Hito | Entregable | Fecha |
+      |------|------------|-------|
+      | 1 | | |
+  - path: 05_Contrato/contract_notes.md
+    content: |
+      # Contrato
+
+      - Términos:
+      - Entregables:
+      - Pagos:
+      - Revisiones:
+  - path: 06_Comunicacion/communication_log.md
+    content: |
+      # Comunicación
+
+      | Fecha | Canal | Resumen | Acción |
+      |-------|-------|---------|--------|
+      | | | | |
+  - path: 07_Entregables/delivery_checklist.md
+    content: |
+      # Checklist de entrega
+
+      - [ ] Entregables completos
+      - [ ] Revisión de calidad
+      - [ ] Entrega confirmada
+  - path: 08_Portafolio/portfolio_case_study.md
+    content: |
+      # Case Study
+
+      ## Project title
+      {project_name}
+
+      ## Overview
+      {description}
+
+      ## Client problem
+      - 
+
+      ## My role
+      - 
+
+      ## Scope
+      - 
+
+      ## Approach
+      - 
+
+      ## Tools and technologies
+      - 
+
+      ## Process
+      - 
+
+      ## Deliverables
+      - 
+
+      ## Results
+      - 
+
+      ## Lessons learned
+      - 
+
+      ## Screenshots and media
+      - 
+
+      ## Skills demonstrated
+      - 
+  - path: 09_Evaluacion/final_evaluation.md
+    content: |
+      # Evaluación final
+
+      - Resultado:
+      - Feedback:
+      - Lecciones aprendidas:
